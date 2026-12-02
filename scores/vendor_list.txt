@@ -1,0 +1,96 @@
+This is a list of third parties that may receive your data if you use Square products or services. Please note that not all vendors will receive your data; this depends on various factors such as the specific services you use and the choices you make. For example, payment processors listed here will only receive your data if you use their specific payment method (e.g., American Express vs. Discover). Square ensures the continued privacy and security of your data by conducting robust due diligence on third parties and entering into contractual arrangements to guarantee data is treated safely, securely and in compliance with applicable privacy laws.
+
+Adobe Inc.
+Adyen N.V.
+Amazon.com, Inc.
+American Express Company
+Amplitude, Inc.
+Apple Inc.
+Atlassian Corporation Plc
+Barclays PLC
+Bitly, Inc.
+Bugsnag Inc.
+Buildkite Pty Ltd
+Capital One Financial Corporation
+Cloudinary Ltd.
+Coinbase Global, Inc.
+Concentrix Solutions Corporation
+Confluent, Inc.
+Constant Contact, Inc.
+Contentful GmbH
+Cypress.io, Inc.
+Databricks, Inc.
+Datadog, Inc.
+Delighted, Inc.
+Discover
+Discourse.org
+EasyPost
+Elastic N.V.
+Equifax Inc.
+Experian plc
+Everlink
+Fastly, Inc.
+Fiserv, Inc.
+Foundever Operating Corporation
+Google LLC
+Helpshift
+IDEMIA
+IDology, Inc.
+Interac
+IntouchCX Inc
+Intuit Inc.
+JCB
+JPMorgan Chase & Co.
+LaunchDarkly, Inc.
+LexisNexis Risk Solutions
+LiveChat Software S.A.
+Lob
+Magnite, Inc.
+Mapbox, Inc.
+Marqeta, Inc.
+Mastercard Incorporated
+MaxMind, Inc.
+MessageBird
+Meta Platforms, Inc.
+Microsoft Corporation
+MongoDB, Inc.
+Nacha
+Narrative I/O, Inc.
+New Relic, Inc.
+Ocrolus, Inc.
+OneTrust LLC
+OpenAI, L.P.
+Optimizely, Inc.
+Outreach.io, Inc.
+PagerDuty, Inc.
+PayPal Holdings, Inc.
+Persona Identities, Inc.
+Plaid, Inc.
+Pusher Limited
+Q2 Software, Inc.
+Raintank Inc., d/b/a Grafana Labs
+Rakuten Rewards
+Redis Ltd.
+Salesforce, Inc.
+SendSafely, Inc.
+Sentry
+Service Now
+Snowflake Inc.
+Snyk Ltd.
+Socure Inc.
+Stripe Payments Company LLC
+Tecton
+The Sage Group plc
+TransUnion LLC
+Trulioo Information Services Inc.
+Twilio Inc.
+Typeform SL
+Uhura Solutions
+Union Pay
+Visa
+VoiceBase, Inc.
+WhyLabs
+X Corp.
+Yahoo Ad Tech Australia Pty Ltd
+Yahoo Ad Tech LLC
+Yelp Inc.
